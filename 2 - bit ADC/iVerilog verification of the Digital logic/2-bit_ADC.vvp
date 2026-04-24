@@ -1,0 +1,43 @@
+#! /mingw64/bin/vvp
+:ivl_version "13.0 (stable)" "(v13_0)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\msys64\mingw64\lib\ivl\system.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\va_math.vpi";
+S_000002181398ac60 .scope module, "adc_2bit" "adc_2bit" 2 2;
+ .timescale -9 -12;
+    .port_info 0 /INPUT 1 "OUT1";
+    .port_info 1 /INPUT 1 "OUT2";
+    .port_info 2 /INPUT 1 "OUT3";
+    .port_info 3 /OUTPUT 1 "L1";
+    .port_info 4 /OUTPUT 1 "L2";
+    .port_info 5 /OUTPUT 1 "L3";
+    .port_info 6 /OUTPUT 1 "L4";
+o000002181398af68 .functor BUFZ 1, c4<z>; HiZ drive
+L_00000218137375e0 .functor NOT 1, o000002181398af68, C4<0>, C4<0>, C4<0>;
+o000002181398af98 .functor BUFZ 1, c4<z>; HiZ drive
+L_000002181373c3e0 .functor NOT 1, o000002181398af98, C4<0>, C4<0>, C4<0>;
+o000002181398afc8 .functor BUFZ 1, c4<z>; HiZ drive
+L_000002181373c1e0 .functor NOT 1, o000002181398afc8, C4<0>, C4<0>, C4<0>;
+L_0000021813987280 .functor BUFZ 1, o000002181398af68, C4<0>, C4<0>, C4<0>;
+L_00000218139872f0 .functor AND 1, L_00000218137375e0, o000002181398af98, C4<1>, C4<1>;
+L_0000021813987360 .functor AND 1, L_00000218137375e0, L_000002181373c3e0, o000002181398afc8, C4<1>;
+L_00000218139873d0 .functor AND 1, L_00000218137375e0, L_000002181373c3e0, L_000002181373c1e0, C4<1>;
+v0000021813737810_0 .net "L1", 0 0, L_0000021813987280;  1 drivers
+v0000021813737540_0 .net "L2", 0 0, L_00000218139872f0;  1 drivers
+v0000021813986d90_0 .net "L3", 0 0, L_0000021813987360;  1 drivers
+v0000021813986e30_0 .net "L4", 0 0, L_00000218139873d0;  1 drivers
+v0000021813986ed0_0 .net "OUT1", 0 0, o000002181398af68;  0 drivers
+v0000021813986f70_0 .net "OUT2", 0 0, o000002181398af98;  0 drivers
+v0000021813987010_0 .net "OUT3", 0 0, o000002181398afc8;  0 drivers
+v00000218139870b0_0 .net "not_OUT1", 0 0, L_00000218137375e0;  1 drivers
+v0000021813987150_0 .net "not_OUT2", 0 0, L_000002181373c3e0;  1 drivers
+v00000218139cc0a0_0 .net "not_OUT3", 0 0, L_000002181373c1e0;  1 drivers
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "2-bit_ADC.v";

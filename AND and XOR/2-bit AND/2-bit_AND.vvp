@@ -1,0 +1,25 @@
+#! /mingw64/bin/vvp
+:ivl_version "13.0 (stable)" "(v13_0)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\msys64\mingw64\lib\ivl\system.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\va_math.vpi";
+S_000002656df07250 .scope module, "and_2bit" "and_2bit" 2 1;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "x";
+    .port_info 1 /INPUT 1 "y";
+    .port_info 2 /OUTPUT 1 "and_val";
+o000002656dd97948 .functor BUFZ 1, c4<z>; HiZ drive
+o000002656dd97978 .functor BUFZ 1, c4<z>; HiZ drive
+L_000002656df07480 .functor AND 1, o000002656dd97948, o000002656dd97978, C4<1>, C4<1>;
+v000002656df077f0_0 .net "and_val", 0 0, L_000002656df07480;  1 drivers
+v000002656df0c1c0_0 .net "x", 0 0, o000002656dd97948;  0 drivers
+v000002656df073e0_0 .net "y", 0 0, o000002656dd97978;  0 drivers
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "2-bit_AND.v";

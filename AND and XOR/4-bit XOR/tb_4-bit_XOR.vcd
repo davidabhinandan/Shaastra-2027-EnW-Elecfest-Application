@@ -1,0 +1,125 @@
+$date
+	Thu Apr 23 18:20:04 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module xor_gate_tb $end
+$var wire 1 ! y_ref $end
+$var wire 1 " y $end
+$var wire 1 # mismatch $end
+$var reg 1 $ a $end
+$var reg 1 % b $end
+$var reg 1 & c $end
+$var reg 1 ' d $end
+$scope module dut $end
+$var wire 1 $ a $end
+$var wire 1 % b $end
+$var wire 1 & c $end
+$var wire 1 ' d $end
+$var wire 1 " exclusive_or $end
+$var wire 1 ( intermediate1 $end
+$var wire 1 ) intermediate2 $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0)
+0(
+0'
+0&
+0%
+0$
+0#
+0"
+0!
+$end
+#10000
+1"
+1)
+0#
+1!
+1'
+#20000
+0'
+1&
+#30000
+0"
+0)
+0#
+0!
+1'
+#40000
+1"
+0#
+1!
+1(
+0'
+0&
+1%
+#50000
+0"
+1)
+0#
+0!
+1'
+#60000
+0'
+1&
+#70000
+1"
+0)
+0#
+1!
+1'
+#80000
+0'
+0&
+0%
+1$
+#90000
+0"
+1)
+0#
+0!
+1'
+#100000
+0'
+1&
+#110000
+1"
+0)
+0#
+1!
+1'
+#120000
+0"
+0#
+0!
+0(
+0'
+0&
+1%
+#130000
+1"
+1)
+0#
+1!
+1'
+#140000
+0'
+1&
+#150000
+0"
+0)
+0#
+0!
+1'
+#160000

@@ -1,0 +1,83 @@
+$date
+	Thu Apr 23 17:27:12 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module adc_2bit_testbench $end
+$var wire 1 ! L4 $end
+$var wire 1 " L3 $end
+$var wire 1 # L2 $end
+$var wire 1 $ L1 $end
+$var reg 1 % OUT1 $end
+$var reg 1 & OUT2 $end
+$var reg 1 ' OUT3 $end
+$scope module dut $end
+$var wire 1 $ L1 $end
+$var wire 1 # L2 $end
+$var wire 1 " L3 $end
+$var wire 1 ! L4 $end
+$var wire 1 % OUT1 $end
+$var wire 1 & OUT2 $end
+$var wire 1 ' OUT3 $end
+$var wire 1 ( not_OUT1 $end
+$var wire 1 ) not_OUT2 $end
+$var wire 1 * not_OUT3 $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+1*
+1)
+1(
+0'
+0&
+0%
+0$
+0#
+0"
+1!
+$end
+#10000
+0!
+0*
+1"
+1'
+#20000
+1*
+0"
+0)
+1#
+0'
+1&
+#30000
+0*
+1'
+#40000
+1*
+1)
+0#
+0(
+0'
+0&
+1$
+1%
+#50000
+0*
+1'
+#60000
+1*
+0)
+0'
+1&
+#70000
+0*
+1'
+#80000

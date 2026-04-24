@@ -1,0 +1,35 @@
+#! /mingw64/bin/vvp
+:ivl_version "13.0 (stable)" "(v13_0)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\msys64\mingw64\lib\ivl\system.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\va_math.vpi";
+S_0000022a89167140 .scope module, "xor_4bit" "xor_4bit" 2 1;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "a";
+    .port_info 1 /INPUT 1 "b";
+    .port_info 2 /INPUT 1 "c";
+    .port_info 3 /INPUT 1 "d";
+    .port_info 4 /OUTPUT 1 "exclusive_or";
+o0000022a891a7918 .functor BUFZ 1, c4<z>; HiZ drive
+o0000022a891a7948 .functor BUFZ 1, c4<z>; HiZ drive
+L_0000022a8916c3c0 .functor XOR 1, o0000022a891a7918, o0000022a891a7948, C4<0>, C4<0>;
+o0000022a891a7978 .functor BUFZ 1, c4<z>; HiZ drive
+o0000022a891a79a8 .functor BUFZ 1, c4<z>; HiZ drive
+L_0000022a8916be60 .functor XOR 1, o0000022a891a7978, o0000022a891a79a8, C4<0>, C4<0>;
+L_0000022a8916bed0 .functor XOR 1, L_0000022a8916c3c0, L_0000022a8916be60, C4<0>, C4<0>;
+v0000022a891677f0_0 .net "a", 0 0, o0000022a891a7918;  0 drivers
+v0000022a8916ea30_0 .net "b", 0 0, o0000022a891a7948;  0 drivers
+v0000022a8916ead0_0 .net "c", 0 0, o0000022a891a7978;  0 drivers
+v0000022a8916e7e0_0 .net "d", 0 0, o0000022a891a79a8;  0 drivers
+v0000022a8916e880_0 .net "exclusive_or", 0 0, L_0000022a8916bed0;  1 drivers
+v0000022a8916bd20_0 .net "intermediate1", 0 0, L_0000022a8916c3c0;  1 drivers
+v0000022a8916bdc0_0 .net "intermediate2", 0 0, L_0000022a8916be60;  1 drivers
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "4-bit_XOR.v";
